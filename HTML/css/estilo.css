@@ -1,0 +1,198 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+/* TOPO */
+.Topo{
+background:#0d6efd;
+height:300px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.Topo h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.nome{
+color:#9bd0ff;
+}
+
+.Topo p{
+font-size:20px;
+}
+
+/* HERO */
+.hero{
+position:relative;
+width:100%;
+}
+
+.hero-img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.overlay h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+/* CONTAINER */
+.container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+padding:40px;
+}
+
+/* SERVIÇOS */
+.services{
+text-align:center;
+padding:50px 20px;
+background:white;
+}
+
+.service{
+width:250px;
+padding:25px;
+background:#f8f9fa;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.service:hover{
+transform:translateY(-8px);
+}
+
+.icon{
+font-size:40px;
+color:#0d6efd;
+margin-bottom:15px;
+}
+
+/* EXPERIÊNCIA */
+.plans{
+padding:50px 20px;
+text-align:center;
+}
+
+.plan{
+width:250px;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.plan ul{
+list-style:none;
+margin:15px 0;
+}
+
+.plan li{
+padding:5px 0;
+}
+
+.plan button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.plan button:hover{
+background:#0b5ed7;
+}
+
+.destaque{
+border:3px solid #0d6efd;
+}
+
+/* HABILIDADES */
+.domain{
+text-align:center;
+padding:50px;
+background:#e9ecef;
+}
+
+.domain p{
+font-size:18px;
+margin:10px;
+}
+
+/* CONTATO */
+.contact{
+padding:50px;
+text-align:center;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:15px;
+margin-top:20px;
+}
+
+.contact input,
+.contact textarea{
+width:300px;
+padding:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.contact textarea{
+height:120px;
+resize:none;
+}
+
+.contact button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact button:hover{
+background:#0b5ed7;
+}
